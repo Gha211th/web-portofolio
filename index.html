@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <p style="font-size: 0.9rem; font-weight: 500">Gha211th</p>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#">Beranda</a></li>
+          <li><a href="#about-me">Tentang Saya</a></li>
+          <li><a href="#porto">Portofolio</a></li>
+          <li><a href="#pendidikan">Pendidikan</a></li>
+          <li><a href="#">Pengalaman</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="burger-list" id="burger-list">&#9776;</div>
+      </nav>
+    </header>
+    <section class="introduction">
+      <div class="content-intro">
+        <div class="text-intro">
+          <span style="font-size: 1rem">Hello there 👋, My Name Is-</span>
+          <h1 style="font-size: 2.5rem">Agha Ar-Rafif</h1>
+          <p>IT Student Of <u>IDN BS Solo</u></p>
+          <div style="font-size: 0.8rem">
+            Happy to contribute and also build something that useful and unique!
+          </div>
+          <button type="button">Contact Me!</button>
+        </div>
+        <img src="assets/agha.png" alt="profile" />
+      </div>
+    </section>
+    <section class="about-me" id="about-me">
+      <div class="about-me-session">
+        <div class="about-me-content">
+          <div class="about-me-text">
+            <h3>Tentang Saya</h3>
+            <p>
+              Agha Ar-Rafif, sama seperti anak smk pada umumnya, kerjaannya
+              sehari-hari kalo gk belajar ya main, pada umumnya dia sering kali
+              bermain dengan komputer untuk belajar hal-hal baru seperti
+              ngoding, dan juga mempelajari beberapa software.
+            </p>
+          </div>
+          <div class="about-me-text">
+            <h3>Spesialis tech stack dasar</h3>
+            <p>
+              Terbiasa menggunakan html, css dan javascript dasar untuk
+              pengembangan web sederhana saat masih SMK, pada saat membuat web
+              ini Agha masih menggunakan vanilla css dan js untuk mengembangkan
+              web portofolionya sendiri
+            </p>
+          </div>
+        </div>
+        <div class="about-me-content">
+          <div class="about-me-text">
+            <h3>Kontribusi dalam tim</h3>
+            <p>
+              Berpengalaman berkontribusi dalam tim dalam kegiatan akademik dan
+              non akademik, sudah selama 3 tahun berkontribusi dalam tim sebagai
+              leader, follower dan supporter dalam tim, cek lebih lengkap
+              tentang pengalaman dalam sesi
+              <a href="#" style="color: black">Pengalaman</a>
+            </p>
+          </div>
+          <div class="about-me-text">
+            <h3>Get in touch</h3>
+            <p>
+              mari terkoneksi melalui social media dengan link atau ke sesi
+              <a href="#" style="color: black">Contact</a>, hubungi jika
+              memperlukan atau ada urusan, anyway, feel free to talk.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="porto" id="porto">
+      <div class="content-porto">
+        <div class="header-porto">
+          <h3 style="font-size: 3rem">Portofolio</h3>
+          <span>A project i've created</span>
+        </div>
+        <div class="project-porto">
+          <div class="list-project-porto">
+            <figure class="project-item-porto">
+              <img src="assets/flutter1.png" alt="photo" />
+              <h4>Lakoni Todo-list app</h4>
+              <p>
+                Lakoni is the Todo-list app built with flutter as the framework
+                of dart, also sqflite for local strorage management, check the
+                project by the <a href="#" style="color: black">Link</a>
+              </p>
+            </figure>
+            <figure class="project-item-porto">
+              <img src="assets/cat.jpg" alt="photo" />
+              <h4>Project Web</h4>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Molestias, nisi natus voluptates nulla corporis ducimus modi
+                illo voluptatem suscipit dolor!
+              </p>
+            </figure>
+          </div>
+          <div class="list-project-porto">
+            <figure class="project-item-porto">
+              <img src="assets/cat.jpg" alt="photo" />
+              <h4>Project Web</h4>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Molestias, nisi natus voluptates nulla corporis ducimus modi
+                illo voluptatem suscipit dolor!
+              </p>
+            </figure>
+            <figure class="project-item-porto">
+              <img src="assets/cat.jpg" alt="photo" />
+              <h4>Project Web</h4>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Molestias, nisi natus voluptates nulla corporis ducimus modi
+                illo voluptatem suscipit dolor!
+              </p>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="pendidikan" id="pendidikan">
+      <div class="content-pendidikan">
+        <div class="header-pendidikan">
+          <h3 style="font-size: 3rem">Riwayat Pendidikan</h3>
+          <p>Riwayat pendidikan Agha Ar-Rafif</p>
+        </div>
+        <ul class="list-pendidikan">
+          <li><img src="assets/sd.png" alt="_" /></li>
+          <li><img src="assets/smp.png" alt="_" /></li>
+        </ul>
+      </div>
+    </section>
+  </body>
+  <script>
+    const burgerList = document.getElementById("burger-list");
+    const navMenu = document.getElementById("nav-menu");
+
+    burgerList.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+  </script>
+</html>
