@@ -361,3 +361,81 @@ section {
     }
 }
 /* SECTION PENDIDIKAN END */
+
+/* SECTION PENGALAMAN */
+.pengalaman {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.header-pengalaman {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    padding-top: 2rem;
+}
+
+.content-pengalaman {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.project-pengalaman {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    padding: 0 10%;
+}
+
+@media (max-width: 1024px) {
+    .project-pengalaman {
+        flex-direction: column;
+        gap: 4rem;
+        padding: 0 0;
+    }
+}
+
+.list-project-pengalaman {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4rem;
+    width: 100%;
+}
+
+.project-item-pengalaman {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: justify;
+    padding: 2rem;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.project-item-pengalaman:hover {
+    transform: scale(1.1);
+}
+
+.project-item-pengalaman img {
+    height: auto;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+.project-item-pengalaman h4 {
+    font-size: 1.5rem;
+    padding-top: 1rem;
+}
+
+/* SECTION PENGALAMAN END */
