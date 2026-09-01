@@ -439,3 +439,111 @@ section {
 }
 
 /* SECTION PENGALAMAN END */
+
+/* SECTION CONTACT */
+.contact {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 80vh;
+    padding-top: 10rem;
+    gap: 4rem;
+    justify-content: unset;
+    align-items: center;
+}
+
+.contact-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.header-contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.list-contact {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+    list-style-type: none;
+}
+
+.list-contact li a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+}
+
+.list-contact li a img {
+    width: 50%;
+    height: auto;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+.list-contact li a:hover {
+    transform: scale(1.1);
+}
+
+.list-contact li a img:hover {
+    transform: none;
+}
+
+.footer {
+    width: 100vw;
+    background-color: black;
+    color: white;
+    padding: 3rem 6%;
+    margin-top: auto;
+    margin-left: calc(-6%);
+    margin-right: calc(-6%);
+}
+
+.list-footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    gap: 2rem;
+}
+
+.footer-creator {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer-creator h2 {
+    font-size: 1.5rem;
+}
+
+.footer-kategori {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer-tautan {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .list-footer {
+        flex-direction: column;
+        gap: 2rem;
+    }
+}
+/* SECTION CONTACT END */
